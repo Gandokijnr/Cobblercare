@@ -35,7 +35,7 @@
         <p
           class="font-body text-lg md:text-xl text-muted-foreground leading-relaxed mb-10 max-w-lg"
         >
-          Expert restoration for shoes, bags, and leather accessories — crafted
+          Expert restoration for shoes, bags, and leather accessories crafted
           with precision and care.
         </p>
 

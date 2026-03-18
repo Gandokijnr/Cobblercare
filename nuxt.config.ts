@@ -44,7 +44,10 @@ export default defineNuxtConfig({
         },
         { name: "twitter:image", content: "/assets/hero-shoe.jpg" },
       ],
-      link: [{ rel: "icon", type: "image/x-icon", href: "/favicon.ico" }],
+      link: [
+        { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
+        { rel: "alternate icon", type: "image/x-icon", href: "/favicon.ico" },
+      ],
     },
   },
 });
